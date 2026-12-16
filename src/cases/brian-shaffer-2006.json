@@ -1,0 +1,467 @@
+{
+  "id": "brian-shaffer-2006",
+  "filename": "brian-shaffer-2006.json",
+  "title": "El misterio Brian Shaffer (2006)",
+  "subtitle": "Entró a un bar rodeado de cámaras… y nunca salió",
+  "seed": 20060401,
+  "fps": 60,
+  "durationSec": 60,
+  "board": {
+    "w": 4320,
+    "h": 7680,
+    "mapCenter": [2160, 3840],
+    "mapRadius": 1780,
+    "polylines": [
+      {
+        "kind": "river",
+        "width": 14,
+        "points": [
+          [1920, 1850],
+          [1990, 2420],
+          [1950, 3040],
+          [2010, 3680],
+          [2060, 4340],
+          [1980, 5020],
+          [2040, 5780]
+        ]
+      },
+      {
+        "kind": "river",
+        "width": 9,
+        "points": [
+          [1160, 3560],
+          [1480, 3840],
+          [1790, 4120],
+          [2050, 4340]
+        ]
+      },
+      {
+        "kind": "highway",
+        "width": 6,
+        "points": [
+          [2220, 2100],
+          [2280, 2860],
+          [2360, 3460],
+          [2310, 4120],
+          [2250, 4920],
+          [2210, 5880]
+        ]
+      },
+      {
+        "kind": "highway",
+        "width": 4.5,
+        "points": [
+          [980, 3620],
+          [1560, 3520],
+          [2360, 3460],
+          [3180, 3410],
+          [3640, 3360]
+        ]
+      },
+      {
+        "kind": "highway",
+        "width": 4.5,
+        "points": [
+          [1240, 6520],
+          [1780, 5880],
+          [2250, 4920],
+          [2380, 3440]
+        ]
+      },
+      {
+        "kind": "border",
+        "width": 5,
+        "points": [
+          [1120, 2720],
+          [1980, 2320],
+          [3120, 2580],
+          [3480, 3820],
+          [3260, 6180],
+          [1540, 6820],
+          [940, 5240],
+          [1120, 2720]
+        ]
+      }
+    ],
+    "regionLabels": [
+      { "text": "OHIO", "pos": [2940, 2240], "size": 98 },
+      { "text": "CAMPUS OSU", "pos": [2120, 2940], "size": 58 },
+      { "text": "N. HIGH STREET", "pos": [2580, 3180], "size": 46, "rot": -84 },
+      { "text": "SOUTH CAMPUS GATEWAY", "pos": [2640, 3580], "size": 52 },
+      { "text": "RÍO OLENTANGY", "pos": [1820, 3140], "size": 46, "rot": -86 },
+      { "text": "COLUMBUS", "pos": [2240, 4050], "size": 84 },
+      { "text": "RÍO SCIOTO", "pos": [1860, 4740], "size": 46, "rot": -86 },
+      { "text": "I-270 OUTERBELT", "pos": [1380, 2460], "size": 42, "rot": -22 },
+      { "text": "HILLIARD", "pos": [1240, 6310], "size": 72 },
+      { "text": "CONDADO FRANKLIN", "pos": [2760, 5820], "size": 60 }
+    ]
+  },
+  "items": [
+    {
+      "id": "map_columbus",
+      "type": "mapPoint",
+      "pos": [2240, 3860],
+      "label": "COLUMBUS",
+      "tag": "COLUMBUS, OHIO · 01 ABR 2006",
+      "tagOffset": [0, -118],
+      "circleRadius": 108
+    },
+    {
+      "id": "map_bar",
+      "type": "mapPoint",
+      "pos": [2380, 3440],
+      "label": "UGLY TUNA SALOONA",
+      "tag": "UGLY TUNA SALOONA · 1:15 AM",
+      "tagOffset": [0, -118],
+      "circleRadius": 102
+    },
+    {
+      "id": "map_obra",
+      "type": "mapPoint",
+      "pos": [2540, 4180],
+      "label": "PASILLO TRASERO",
+      "tag": "SALIDA OCULTA · OBRA",
+      "tagOffset": [0, -112],
+      "circleRadius": 98
+    },
+    {
+      "id": "map_hilliard",
+      "type": "mapPoint",
+      "pos": [1260, 6500],
+      "label": "HILLIARD, OHIO",
+      "tag": "PING CELULAR · HILLIARD, OH",
+      "tagOffset": [0, -124],
+      "circleRadius": 124,
+      "pingPulse": true
+    },
+    {
+      "id": "photo_gateway",
+      "type": "photo",
+      "exhibit": "EX. 01",
+      "pos": [1220, 3240],
+      "width": 760,
+      "height": 530,
+      "rot": -2.4,
+      "artId": "shaffer_gateway_bar",
+      "captionTitle": "South Campus Gateway · Escalera y Bar",
+      "tag": "BAR GATEWAY · 1:15 AM",
+      "tagSide": "bottom",
+      "secondaryTag": "RODEADO DE CÁMARAS",
+      "pinAnchor": [265, 190]
+    },
+    {
+      "id": "memo_cctv",
+      "type": "memo",
+      "exhibit": "EX. 02",
+      "pos": [3220, 2860],
+      "width": 820,
+      "height": 540,
+      "rot": 1.2,
+      "header": "REGISTRO CCTV — GATEWAY",
+      "sub": "01 ABR 2006 · CIERRE 02:00 AM",
+      "lines": [
+        "> ENTRADA BAR: 01:15 AM",
+        "> ÚLTIMA CÁMARA: 01:55 AM",
+        "> REGISTRO: 0 SALIDAS",
+        "> AUTO EN CASA · VUELO PERDIDO"
+      ],
+      "pinAnchor": [-340, -205]
+    },
+    {
+      "id": "photo_ficha",
+      "type": "photo",
+      "exhibit": "EX. 03",
+      "pos": [1120, 4600],
+      "width": 750,
+      "height": 530,
+      "rot": 2.1,
+      "artId": "shaffer_missing_poster",
+      "captionTitle": "Ficha de Desaparecido · Brian Shaffer",
+      "tag": "BRIAN SHAFFER · 27 AÑOS",
+      "tagSide": "bottom",
+      "secondaryTag": "CERO RASTROS",
+      "pinAnchor": [260, -195],
+      "missingPoster": {
+        "title": "DESAPARECIDO",
+        "name": "BRIAN SHAFFER",
+        "age": "27 AÑOS",
+        "height": "1.88 M",
+        "eyes": "AVELLANA",
+        "lastSeen": "01 ABR 2006 · 1:55 AM",
+        "caseCode": "COLUMBUS PD · #06"
+      }
+    },
+    {
+      "id": "photo_obra",
+      "type": "photo",
+      "exhibit": "EX. 04",
+      "pos": [3160, 4800],
+      "width": 760,
+      "height": 530,
+      "rot": -2.0,
+      "artId": "shaffer_back_corridor",
+      "captionTitle": "Pasillo trasero · Zona en construcción",
+      "tag": "ZONA EN CONSTRUCCIÓN",
+      "tagSide": "bottom",
+      "secondaryTag": "SALIDA SIN CÁMARAS",
+      "pinAnchor": [-260, -195]
+    },
+    {
+      "id": "memo_torre",
+      "type": "memo",
+      "exhibit": "EX. 05",
+      "pos": [3060, 6540],
+      "width": 820,
+      "height": 530,
+      "rot": -1.1,
+      "header": "ANTENA CELULAR — HILLIARD",
+      "sub": "SEPTIEMBRE 2006 · +5 MESES",
+      "lines": [
+        "> SEÑAL DETECTADA A KILÓMETROS",
+        "> TORRE HILLIARD · BREVE PULSO",
+        "> SIN RESPUESTA POSTERIOR",
+        "> SILENCIO TOTAL DESDE ENTONCES"
+      ],
+      "pinAnchor": [-340, -205]
+    }
+  ],
+  "routes": [
+    { "id": "route_col_bar", "from": "map_columbus", "to": "map_bar", "dashed": true },
+    { "id": "str_bar_gateway", "from": "map_bar", "to": "photo_gateway", "dashed": false, "sag": 0.024 },
+    { "id": "str_bar_cctv", "from": "map_bar", "to": "memo_cctv", "dashed": false, "sag": 0.02 },
+    { "id": "str_gateway_ficha", "from": "photo_gateway", "to": "photo_ficha", "dashed": false, "sag": 0.022 },
+    { "id": "str_bar_obra", "from": "map_bar", "to": "map_obra", "dashed": true },
+    { "id": "str_ficha_obra_pt", "from": "photo_ficha", "to": "map_obra", "dashed": false, "sag": 0.025 },
+    { "id": "str_obra_pt_card", "from": "map_obra", "to": "photo_obra", "dashed": false, "sag": 0.02 },
+    { "id": "route_bar_hilliard", "from": "map_bar", "to": "map_hilliard", "dashed": true },
+    { "id": "str_hilliard_torre", "from": "map_hilliard", "to": "memo_torre", "dashed": false, "sag": 0.022 }
+  ],
+  "beats": [
+    {
+      "id": "beat_1",
+      "index": 1,
+      "tag": "YEAR_CARD",
+      "label": "Silueta + Año 2002→2006 · 1 Abril",
+      "startSec": 0,
+      "endSec": 3,
+      "narration": "Todas las cámaras lo grabaron entrar… pero ninguna lo vio salir jamás.",
+      "cameraTarget": [2240, 3980],
+      "cameraEndTarget": [2240, 3840],
+      "cameraZoom": 0.46,
+      "cameraEndZoom": 0.94,
+      "cameraKeyframes": [
+        { "offsetSec": 0.0, "target": [2240, 3980], "zoom": 0.46 },
+        { "offsetSec": 1.25, "target": [2240, 3860], "zoom": 0.86, "move": "glide" },
+        { "offsetSec": 3.0, "target": [2240, 3820], "zoom": 0.94, "move": "hold" }
+      ],
+      "cameraTransition": "cut",
+      "overBoardSilhouette": {
+        "enabled": true,
+        "durationSec": 1.25,
+        "shoulderSide": "left"
+      },
+      "yearCard": {
+        "smallTop": "1 ABRIL",
+        "fromYear": "2002",
+        "toYear": "2006",
+        "locationSub": "COLUMBUS, OHIO · EE. UU."
+      }
+    },
+    {
+      "id": "beat_2",
+      "index": 2,
+      "tag": "CONNECT",
+      "label": "Columbus, Ohio + Bar Gateway 1:15 AM",
+      "startSec": 3,
+      "endSec": 11,
+      "narration": "Primero de abril de dos mil seis, Ohio. Brian Shaffer, de veintisiete años, entró a un bar rodeado de cámaras de seguridad a la una y quince.",
+      "cameraTarget": [2240, 3860],
+      "cameraEndTarget": [1230, 3245],
+      "cameraZoom": 0.9,
+      "cameraEndZoom": 1.08,
+      "cameraKeyframes": [
+        { "offsetSec": 0.0, "target": [2240, 3860], "zoom": 0.9 },
+        { "offsetSec": 1.6, "target": [2380, 3440], "zoom": 0.94, "move": "glide" },
+        { "offsetSec": 1.85, "target": [2380, 3440], "zoom": 1.12, "move": "snap" },
+        { "offsetSec": 3.55, "target": [2380, 3440], "zoom": 1.16, "move": "hold" },
+        { "offsetSec": 3.9, "target": [1220, 3240], "zoom": 0.96, "move": "whip" },
+        { "offsetSec": 5.65, "target": [1220, 3240], "zoom": 1.03, "move": "hold" },
+        { "offsetSec": 5.9, "target": [1230, 3245], "zoom": 1.1, "move": "snap" },
+        { "offsetSec": 8.0, "target": [1230, 3245], "zoom": 1.08, "move": "hold" }
+      ],
+      "cameraTransition": "glide",
+      "transitionDurationSec": 0.5
+    },
+    {
+      "id": "beat_3",
+      "index": 3,
+      "tag": "VINTAGE_2D_INSERT",
+      "label": "CCTV 1:55 AM · Escalera y desaparición",
+      "startSec": 11,
+      "endSec": 21,
+      "narration": "A la una y cincuenta y cinco, una cámara lo captó hablando afuera. Dio la vuelta para entrar… y se esfumó.",
+      "cameraTarget": [2380, 3440],
+      "cameraEndTarget": [2540, 3360],
+      "cameraZoom": 0.94,
+      "cameraEndZoom": 1.02,
+      "cameraTransition": "whip",
+      "transitionDurationSec": 0.35,
+      "vintageInsert": {
+        "scene": "shaffer_cctv_escalator",
+        "labelTop": "CAM 04 · 01 ABR 2006 · GATEWAY",
+        "labelCallout": "1:55 AM · ESCALERA ELÉCTRICA",
+        "irisDurationSec": 0.35
+      }
+    },
+    {
+      "id": "beat_4",
+      "index": 4,
+      "tag": "DOC_FOCUS",
+      "label": "Registro CCTV · 0 SALIDAS + DESAPARECIDO",
+      "startSec": 21,
+      "endSec": 31,
+      "narration": "El bar cerró a las dos. Grabaron salir a todos los clientes menos a él. Su auto seguía en casa y perdió su vuelo a Miami.",
+      "cameraTarget": [3220, 2770],
+      "cameraEndTarget": [3245, 2945],
+      "cameraZoom": 0.88,
+      "cameraEndZoom": 0.98,
+      "cameraKeyframes": [
+        { "offsetSec": 0.0, "target": [3220, 2770], "zoom": 0.88 },
+        { "offsetSec": 1.65, "target": [3210, 2812], "zoom": 0.94, "move": "glide" },
+        { "offsetSec": 3.6, "target": [3230, 2866], "zoom": 0.95, "move": "glide" },
+        { "offsetSec": 3.85, "target": [3245, 2866], "zoom": 1.0, "move": "snap" },
+        { "offsetSec": 5.8, "target": [3215, 2918], "zoom": 0.93, "move": "glide" },
+        { "offsetSec": 7.9, "target": [3235, 2940], "zoom": 0.95, "move": "glide" },
+        { "offsetSec": 8.15, "target": [3245, 2955], "zoom": 1.01, "move": "snap" },
+        { "offsetSec": 10.0, "target": [3245, 2945], "zoom": 0.98, "move": "hold" }
+      ],
+      "cameraTransition": "whip",
+      "transitionDurationSec": 0.35
+    },
+    {
+      "id": "beat_5",
+      "index": 5,
+      "tag": "REVEAL_PHOTO",
+      "label": "Ficha Desaparecido → Obra en construcción",
+      "startSec": 31,
+      "endSec": 41,
+      "narration": "Revisaron bares vecinos y basureros: cero rastros. Solo había una salida oculta hacia una obra en construcción…",
+      "cameraTarget": [1120, 4600],
+      "cameraEndTarget": [3160, 4805],
+      "cameraZoom": 0.96,
+      "cameraEndZoom": 1.1,
+      "cameraKeyframes": [
+        { "offsetSec": 0.0, "target": [1120, 4600], "zoom": 0.96 },
+        { "offsetSec": 1.8, "target": [1120, 4600], "zoom": 1.01, "move": "hold" },
+        { "offsetSec": 2.05, "target": [1135, 4605], "zoom": 1.1, "move": "snap" },
+        { "offsetSec": 3.9, "target": [1135, 4605], "zoom": 1.12, "move": "hold" },
+        { "offsetSec": 4.25, "target": [2540, 4180], "zoom": 0.98, "move": "whip" },
+        { "offsetSec": 5.8, "target": [2540, 4180], "zoom": 1.06, "move": "hold" },
+        { "offsetSec": 6.15, "target": [3160, 4800], "zoom": 0.96, "move": "whip" },
+        { "offsetSec": 7.9, "target": [3160, 4800], "zoom": 1.02, "move": "hold" },
+        { "offsetSec": 8.15, "target": [3160, 4805], "zoom": 1.1, "move": "snap" },
+        { "offsetSec": 10.0, "target": [3160, 4805], "zoom": 1.12, "move": "hold" }
+      ],
+      "cameraTransition": "whip",
+      "transitionDurationSec": 0.35
+    },
+    {
+      "id": "beat_6",
+      "index": 6,
+      "tag": "INTERTITLE",
+      "label": "5 meses después · Ping en Hilliard, Ohio",
+      "startSec": 41,
+      "endSec": 51,
+      "narration": "Cinco meses después, su teléfono emitió una última señal a kilómetros del lugar… y luego silencio total.",
+      "cameraTarget": [3160, 4800],
+      "cameraEndTarget": [3070, 6580],
+      "cameraZoom": 1.04,
+      "cameraEndZoom": 0.98,
+      "cameraKeyframes": [
+        { "offsetSec": 0.0, "target": [3160, 4800], "zoom": 1.04 },
+        { "offsetSec": 2.2, "target": [3160, 4800], "zoom": 1.0, "move": "hold" },
+        { "offsetSec": 2.55, "target": [1260, 6500], "zoom": 0.94, "move": "whip" },
+        { "offsetSec": 4.35, "target": [1260, 6500], "zoom": 0.98, "move": "hold" },
+        { "offsetSec": 4.6, "target": [1260, 6500], "zoom": 1.15, "move": "snap" },
+        { "offsetSec": 6.65, "target": [1260, 6500], "zoom": 1.18, "move": "hold" },
+        { "offsetSec": 7.0, "target": [3060, 6460], "zoom": 0.9, "move": "whip" },
+        { "offsetSec": 8.5, "target": [3060, 6555], "zoom": 0.96, "move": "glide" },
+        { "offsetSec": 8.75, "target": [3070, 6590], "zoom": 1.01, "move": "snap" },
+        { "offsetSec": 10.0, "target": [3070, 6580], "zoom": 0.98, "move": "hold" }
+      ],
+      "cameraTransition": "cut",
+      "intertitle": {
+        "headline": "Cinco meses después.",
+        "subline": "SEPTIEMBRE 2006 — HILLIARD, OHIO",
+        "body": "Una última señal rompe el silencio.",
+        "durationSec": 2.4
+      }
+    },
+    {
+      "id": "beat_7",
+      "index": 7,
+      "tag": "NETWORK_REVEAL",
+      "label": "Red completa → Tesis → Título",
+      "startSec": 51,
+      "endSec": 60,
+      "narration": "Veinte años después, nadie sabe si escapó… o si jamás salió de ese edificio. ¿Tú qué crees que pasó?",
+      "cameraTarget": [2160, 4700],
+      "cameraEndTarget": [2160, 4580],
+      "cameraZoom": 0.26,
+      "cameraEndZoom": 0.24,
+      "cameraTransition": "pullout",
+      "transitionDurationSec": 1.35,
+      "thesis": {
+        "strikeMono": "SALIÓ POR LA PUERTA.",
+        "serifLine": "SIGUE DESAPARECIDO",
+        "titleRed": "EL MISTERIO\nBRIAN SHAFFER",
+        "titleSub": "01 ABRIL 2006 · COLUMBUS, OHIO",
+        "closingPinPos": [2380, 3440],
+        "closingPinOffset": 1.65,
+        "thesisStartOffset": 2.2,
+        "glitchStartOffset": 5.4
+      }
+    }
+  ],
+  "events": [
+    { "t": 3.1, "do": "pin", "item": "map_columbus", "word": "Ohio" },
+    { "t": 3.35, "do": "tag", "item": "map_columbus", "word": "Ohio" },
+    { "t": 3.8, "do": "route", "routeId": "route_col_bar", "duration": 0.75, "word": "bar" },
+    { "t": 4.65, "do": "pin", "item": "map_bar", "word": "bar" },
+    { "t": 4.85, "do": "map_circle", "item": "map_bar", "word": "cámaras" },
+    { "t": 5.05, "do": "tag", "item": "map_bar", "word": "bar" },
+    { "t": 6.55, "do": "route", "routeId": "str_bar_gateway", "duration": 0.45 },
+    { "t": 6.95, "do": "reveal_photo", "item": "photo_gateway", "word": "entró" },
+    { "t": 7.35, "do": "tag", "item": "photo_gateway", "word": "una y quince" },
+    { "t": 8.9, "do": "tag", "item": "photo_gateway", "secondary": true, "word": "cámaras de seguridad" },
+
+    { "t": 21.05, "do": "route", "routeId": "str_bar_cctv", "duration": 0.4 },
+    { "t": 21.2, "do": "reveal_memo", "item": "memo_cctv", "word": "cerró" },
+    { "t": 22.8, "do": "underline", "item": "memo_cctv", "lineIndex": 1, "startFrac": 0.04, "endFrac": 0.96, "word": "cámaras" },
+    { "t": 24.8, "do": "circle", "item": "memo_cctv", "lineIndex": 2, "startFrac": 0.55, "endFrac": 1.0, "word": "0 SALIDAS" },
+    { "t": 27.1, "do": "underline", "item": "memo_cctv", "lineIndex": 3, "startFrac": 0.04, "endFrac": 0.98, "word": "vuelo a Miami" },
+    { "t": 29.0, "do": "stamp", "item": "memo_cctv", "text": "DESAPARECIDO", "rot": -10, "word": "DESAPARECIDO" },
+
+    { "t": 31.05, "do": "route", "routeId": "str_gateway_ficha", "duration": 0.4 },
+    { "t": 31.2, "do": "reveal_photo", "item": "photo_ficha", "word": "cero rastros" },
+    { "t": 31.65, "do": "tag", "item": "photo_ficha", "word": "cero rastros" },
+    { "t": 33.2, "do": "tag", "item": "photo_ficha", "secondary": true, "word": "cero rastros" },
+    { "t": 35.25, "do": "route", "routeId": "str_bar_obra", "duration": 0.45 },
+    { "t": 35.35, "do": "route", "routeId": "str_ficha_obra_pt", "duration": 0.45 },
+    { "t": 35.5, "do": "pin", "item": "map_obra", "word": "salida oculta" },
+    { "t": 35.7, "do": "tag", "item": "map_obra", "word": "salida oculta" },
+    { "t": 37.1, "do": "route", "routeId": "str_obra_pt_card", "duration": 0.4 },
+    { "t": 37.25, "do": "reveal_photo", "item": "photo_obra", "word": "construcción" },
+    { "t": 37.65, "do": "tag", "item": "photo_obra", "word": "construcción" },
+    { "t": 39.25, "do": "tag", "item": "photo_obra", "secondary": true, "word": "salida oculta" },
+
+    { "t": 43.35, "do": "route", "routeId": "route_bar_hilliard", "duration": 0.8, "word": "señal" },
+    { "t": 43.6, "do": "pin", "item": "map_hilliard", "word": "señal" },
+    { "t": 43.7, "do": "map_ping", "item": "map_hilliard", "word": "teléfono" },
+    { "t": 44.1, "do": "map_circle", "item": "map_hilliard", "word": "kilómetros" },
+    { "t": 44.45, "do": "tag", "item": "map_hilliard", "word": "kilómetros" },
+    { "t": 48.1, "do": "route", "routeId": "str_hilliard_torre", "duration": 0.4 },
+    { "t": 48.2, "do": "reveal_memo", "item": "memo_torre", "word": "silencio total" },
+    { "t": 49.4, "do": "underline", "item": "memo_torre", "lineIndex": 3, "startFrac": 0.04, "endFrac": 0.96, "word": "silencio total" }
+  ]
+}

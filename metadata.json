@@ -1,0 +1,6 @@
+{
+  "name": "Evidence Board Studio",
+  "description": "Estudio documental determinista en Canvas 2D para mini-documentales verticales 9:16 (1080×1920, 60 FPS) estilo tablero de evidencias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
